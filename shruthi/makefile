@@ -24,6 +24,9 @@ LFUSE          = ff
 HFUSE          = d6
 EFUSE          = fd
 
+# Needed to override default value in avrlib/makefil.mk
+AVRLIB_TOOLS_PATH = /usr/bin/
+
 include avrlib/makefile.mk
 
 include $(DEP_FILE)
